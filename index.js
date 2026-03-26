@@ -13,7 +13,7 @@ dotenv.config();
 const app = express();
 app.use(express.json());
 
-const allowedOrigins = ["http://localhost:5173","https://notes-frontend-alpha-beryl.vercel.app"];
+const allowedOrigins = ["https://notes-mk2-front.vercel.app"];
 app.use(
   cors({
     origin: allowedOrigins,
